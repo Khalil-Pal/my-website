@@ -404,19 +404,15 @@ section { position: relative; }
 .project-tag { color: var(--gold); font: 500 .64rem var(--app-font-mono); letter-spacing: .08em; text-transform: uppercase; }
 .project h3 { max-width: 25rem; margin: 1rem 0 .9rem; color: var(--paper); font: 800 clamp(2rem, 3.2vw, 3.6rem)/.9 var(--app-font-display); letter-spacing: -.085em; }
 .project-description { max-width: 28rem; margin: 0; color: var(--paper-dim); font-size: .78rem; line-height: 1.7; }
-.project-hard-part { max-width: 28rem; margin: 1rem 0 0; color: var(--paper-dim); font-size: .72rem; line-height: 1.7; }
-.project-hard-part strong { color: var(--gold); }
 .project-art { position: relative; order: -1; aspect-ratio: 4 / 3; overflow: hidden; border-bottom: 1px solid var(--line); }
 .project-art::before, .project-art::after { content: ''; position: absolute; border-radius: 50%; }
 .project-art.bot { background: #2b2a60; }
 .project-art.bot::before { width: 280px; height: 280px; top: 15%; left: 15%; background: var(--mint); }
 .project-art.bot::after { width: 160px; height: 160px; right: -8%; bottom: -6%; background: var(--coral); }
-.project-art.nidaa { background: #fff; }
-.project-art.nidaa::before { width: 290px; height: 290px; right: 0; bottom: -12%; background: var(--coral); }
-.project-art.nidaa::after { width: 150px; height: 150px; top: 7%; left: 5%; background: var(--gold); }
+.project-art.jeib { background: #382238; }
 .project-art.emilie { background: #fff; }
 .project-art.emilie::before, .project-art.emilie::after,
-.project-art.nidaa::before, .project-art.nidaa::after,
+.project-art.jeib::before, .project-art.jeib::after,
 .project-art.bot::before, .project-art.bot::after { display: none; }
 .project-art img {
   position: absolute;
@@ -427,6 +423,7 @@ section { position: relative; }
   object-position: center;
   transition: transform .5s cubic-bezier(.2,.8,.2,1), filter .5s ease;
 }
+.project-art.jeib img { width: 50%; height: 70%; margin: auto; object-fit: contain; }
 .project:hover .project-art img { transform: scale(1.05); filter: saturate(1.12); }
 .project-art .art-label { display: none; }
 .art-label {
@@ -441,10 +438,10 @@ section { position: relative; }
   letter-spacing: -.06em;
   transform: translate(-50%, -50%) rotate(-8deg);
 }
-.project.nidaa .art-label { color: var(--paper); background: var(--ink); transform: translate(-50%, -50%) rotate(8deg); }
 .project-footer { display: flex; flex-direction: column; align-items: flex-start; justify-content: space-between; gap: 1.25rem; margin-top: 1.8rem; }
 .stack { display: flex; flex-wrap: wrap; gap: .45rem; }
 .stack span { padding: .34rem .5rem; border: 1px solid var(--line); color: var(--mint); font: 500 .59rem var(--app-font-mono); }
+.project-links { display: flex; flex-wrap: wrap; gap: .65rem 1rem; }
 .project-link { display: inline-flex; align-items: center; gap: .35rem; color: var(--coral); font-size: .7rem; font-weight: 700; }
 .project-link:hover { color: var(--mint); }
 /* Emilie is design work, not engineering — gold index and muted meta set it apart

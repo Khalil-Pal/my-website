@@ -60,7 +60,7 @@ To update it, replace that file — no code change needed.
  ## Featured Projects
  
 - **[Sandy Squirrel Bot](https://t.me/Sandy67_Bot)** — a Telegram bot for downloading media (YouTube, Instagram, Facebook) and converting files between formats, with an async backend, PostgreSQL, and tiered subscriptions.
-- **Nidaa** — a Spring Boot & PostgreSQL platform connecting people in need with volunteers, organizations, and psychologists, with automated priority scoring, geolocation-based matching, and crisis detection *(in progress)*.
+- **[Jeib](https://github.com/Khalil-Pal/money_map-)** — a Windows desktop app to track spending, set budgets, and see how much you can spend each day. [Download the latest release](https://github.com/Khalil-Pal/money_map-/releases/latest).
 - **[Émilie Atelier](https://www.instagram.com/emilie.art4)** — a creative design studio for branding, invitations, and social media design.
 ## Contact
  

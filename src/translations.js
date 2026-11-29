@@ -1,3 +1,13 @@
+const jeibRepo = 'https://github.com/Khalil-Pal/money_map-';
+const jeibProject = {
+  id: 'jeib',
+  index: 'B / 02',
+  artLabel: 'JEIB',
+  stack: ['Java 21', 'JavaFX', 'SQLite'],
+  link: `${jeibRepo}/releases/latest`,
+  sourceLink: jeibRepo,
+};
+
 export const translations = {
   en: {
     languageName: 'English',
@@ -43,7 +53,14 @@ export const translations = {
       intro: 'Three projects that taught me something I could not learn from a tutorial.',
       projects: [
         { id: 'sandy', index: 'A / 01', tag: 'Live · Telegram Bot · May–Jun 2026', title: 'Sandy Squirrel Bot', description: 'Telegram bot downloading media from YouTube, Instagram, Facebook, and converting files (DOCX, PDF, PPTX, images, audio/video) inside the chat.', artLabel: 'SANDY', stack: ['Python', 'aiogram', 'PostgreSQL', 'FFmpeg', 'LibreOffice', 'Pandoc', 'GitHub Actions'], linkLabel: 'Try it live', link: 'https://t.me/Sandy67_Bot' },
-        { id: 'nidaa', index: 'B / 02', tag: 'Full-stack humanitarian platform · In progress', title: 'Nidaa', description: 'A humanitarian coordination platform connecting people in need with volunteers, organizations and psychologists. Spring Boot and PostgreSQL underneath: five role-based workflows, weighted priority scoring (urgency, vulnerability, group size, time spent waiting), nearest-responder matching by Haversine distance, and keyword-driven crisis detection that pushes psychological cases to the front of the queue.', hardPart: 'Making assignment race-condition-safe without locking the table. The volunteer is claimed with a conditional UPDATE guarded on is_available = true, then the request with a second one guarded on status = PENDING. If that second claim updates zero rows, another request won the race — so the volunteer is released back to available. Two simultaneous requests can never take the same responder.', artLabel: 'نداء', stack: ['Java 17', 'Spring Boot', 'Spring Security', 'PostgreSQL', 'JWT', 'REST APIs'], linkLabel: 'View the code', link: 'https://github.com/Khalil-Pal/Nidaa-project' },
+        {
+          ...jeibProject,
+          tag: 'Windows desktop app',
+          title: 'Jeib',
+          description: 'Track spending, set monthly limits, and see how much you can still spend each day. Plan budgets, export reports to Excel or PDF, and keep your data on your computer.',
+          linkLabel: 'Download for Windows',
+          sourceLinkLabel: 'View source on GitHub',
+        },
         { id: 'emilie', index: 'C / 03', tag: 'Design & branding · not a software project', title: 'Émilie Atelier', description: 'A creative design practice working under the L\'Art d\'Émilie mark — brand identity and logo work, promotional and social graphics for food and drink brands, event invitations, and UI/UX layouts. It sits here as design work, not engineering: it shapes how I think about interfaces, but there is no codebase behind it.', artLabel: 'ÉMILIE', stack: ['Branding', 'Logo design', 'Promo design', 'Social media', 'UI/UX'], galleryLabel: 'Selected pieces', gallery: ['Macaron flavour launch, social post', 'Burger combo promotion, poster', 'Donut range poster'], linkLabel: 'See the work on Instagram', link: 'https://www.instagram.com/emilie.art4?igsi=MTlvdXpmdnd1eHYwdQ%3D%3D' },
       ],
     },
@@ -113,7 +130,14 @@ export const translations = {
       kicker: '01 / أعمال مختارة', title: 'أشياء تنبض بالحياة.', intro: 'مشاريع علمتني شيئاً لا يمكن تعلمه من درس تعليمي.',
       projects: [
         { id: 'sandy', index: 'A / 01', tag: 'يعمل الآن · بوت تيليغرام · مايو–يونيو 2026', title: 'Sandy Squirrel Bot', description: 'بوت تيليغرام يحمّل الوسائط من يوتيوب وإنستغرام وفيسبوك، ويحوّل الملفات (DOCX وPDF وPPTX والصور والصوت والفيديو) داخل المحادثة نفسها دون مغادرتها.', artLabel: 'SANDY', stack: ['Python', 'aiogram', 'PostgreSQL', 'FFmpeg', 'LibreOffice', 'Pandoc', 'GitHub Actions'], linkLabel: 'جرّبه الآن', link: 'https://t.me/Sandy67_Bot' },
-        { id: 'nidaa', index: 'B / 02', tag: 'منصة إنسانية متكاملة · قيد التطوير', title: 'Nidaa', description: 'منصة لتنسيق المساعدات الإنسانية تربط المحتاجين بالمتطوعين والمنظمات والأخصائيين النفسيين. تحتها Spring Boot وPostgreSQL: خمسة أدوار لكلّ منها مساره، واحتساب أولوية مرجّح (درجة الإلحاح، الفئات الهشّة، عدد الأفراد، مدة الانتظار)، ومطابقة لأقرب مستجيب بمسافة هافرساين، وكشف للحالات الحرجة من الكلمات المفتاحية يرفع الطلبات النفسية إلى رأس القائمة.', hardPart: 'جعل الإسناد آمناً ضد تسابق العمليات دون قفل الجدول. يُحجز المتطوع بتحديث شرطي مقيّد بـ is_available = true، ثم يُحجز الطلب بتحديث ثانٍ مقيّد بـ status = PENDING. وإذا لم يعدّل التحديث الثاني أي صف، فمعناه أن طلباً آخر سبق إليه، فيعود المتطوع متاحاً كما كان. لا يمكن أبداً أن يحصل طلبان متزامنان على المستجيب نفسه.', artLabel: 'نداء', stack: ['Java 17', 'Spring Boot', 'Spring Security', 'PostgreSQL', 'JWT', 'REST APIs'], linkLabel: 'اطّلع على الكود', link: 'https://github.com/Khalil-Pal/Nidaa-project' },
+        {
+          ...jeibProject,
+          tag: 'تطبيق سطح مكتب لنظام ويندوز',
+          title: 'Jeib · جيب',
+          description: 'تابع مصروفاتك، وحدّد سقف الإنفاق الشهري، واعرف المبلغ المتاح للإنفاق يومياً. خطّط لميزانياتك، وصدّر تقاريرك بصيغة Excel أو PDF، واحتفظ ببياناتك على جهازك.',
+          linkLabel: 'تنزيل لويندوز',
+          sourceLinkLabel: 'عرض الكود على GitHub',
+        },
         { id: 'emilie', index: 'C / 03', tag: 'تصميم وهوية بصرية · ليس مشروعاً برمجياً', title: 'Émilie Atelier', description: 'ممارسة تصميم إبداعية تحت اسم L\'Art d\'Émilie — هوية بصرية وشعارات، ومواد ترويجية ومنشورات لعلامات المأكولات والمشروبات، ودعوات مناسبات، وتخطيطات واجهات. أدرجته هنا بوصفه عمل تصميم لا عمل هندسة: يشكّل طريقة تفكيري في الواجهات، لكن لا كود خلفه.', artLabel: 'ÉMILIE', stack: ['Branding', 'Logo design', 'Promo design', 'Social media', 'UI/UX'], galleryLabel: 'أعمال مختارة', gallery: ['إطلاق نكهات ماكارون · منشور تواصل', 'عرض برغر مشترك · ملصق', 'تشكيلة دونات · ملصق'], linkLabel: 'شاهد الأعمال على Instagram', link: 'https://www.instagram.com/emilie.art4?igsi=MTlvdXpmdnd1eHYwdQ%3D%3D' },
       ],
     },
@@ -150,7 +174,18 @@ export const translations = {
     },
     work: {
       kicker: '01 / избранное', title: 'Проекты с характером.', intro: 'Три проекта, которые научили меня тому, чему не научит туториал.',
-      projects: [{ id: 'sandy', index: 'A / 01', tag: 'Работает · Telegram-бот · май–июнь 2026', title: 'Sandy Squirrel Bot', description: 'Telegram-бот, который скачивает медиа с YouTube, Instagram и Facebook и конвертирует файлы (DOCX, PDF, PPTX, изображения, аудио и видео) прямо в переписке, не выходя из чата.', artLabel: 'SANDY', stack: ['Python', 'aiogram', 'PostgreSQL', 'FFmpeg', 'LibreOffice', 'Pandoc', 'GitHub Actions'], linkLabel: 'Попробовать в Telegram', link: 'https://t.me/Sandy67_Bot' }, { id: 'nidaa', index: 'B / 02', tag: 'Full-stack гуманитарная платформа · в работе', title: 'Nidaa', description: 'Платформа координации гуманитарной помощи: связывает нуждающихся с волонтёрами, организациями и психологами. Внутри — Spring Boot и PostgreSQL: пять ролей со своими сценариями, взвешенный расчёт приоритета (срочность, уязвимость, число людей, время ожидания), подбор ближайшего исполнителя по формуле гаверсинуса и определение кризисных обращений по ключевым словам, которое поднимает психологические запросы в начало очереди.', hardPart: 'Сделать назначение устойчивым к гонкам, не блокируя таблицу. Волонтёр захватывается условным UPDATE с проверкой is_available = true, заявка — вторым, с проверкой status = PENDING. Если второй запрос обновил ноль строк, значит гонку выиграл кто-то другой, и волонтёр возвращается в доступные. Две одновременные заявки не могут получить одного и того же человека.', artLabel: 'نداء', stack: ['Java 17', 'Spring Boot', 'Spring Security', 'PostgreSQL', 'JWT', 'REST APIs'], linkLabel: 'Посмотреть код', link: 'https://github.com/Khalil-Pal/Nidaa-project' }, { id: 'emilie', index: 'C / 03', tag: 'Дизайн и брендинг · не программный проект', title: 'Émilie Atelier', description: 'Творческая дизайн-практика под маркой L\'Art d\'Émilie — фирменный стиль и логотипы, рекламные и соцсетевые макеты для брендов еды и напитков, приглашения на события и UI/UX-макеты. Здесь он стоит именно как дизайн, а не инженерия: он влияет на то, как я думаю об интерфейсах, но кода за ним нет.', artLabel: 'ÉMILIE', stack: ['Branding', 'Logo design', 'Promo design', 'Social media', 'UI/UX'], galleryLabel: 'Избранные работы', gallery: ['Запуск вкусов макарон · пост для соцсетей', 'Комбо с бургером · постер', 'Линейка донатов · постер'], linkLabel: 'Посмотреть работы в Instagram', link: 'https://www.instagram.com/emilie.art4?igsi=MTlvdXpmdnd1eHYwdQ%3D%3D' }],
+      projects: [
+        { id: 'sandy', index: 'A / 01', tag: 'Работает · Telegram-бот · май–июнь 2026', title: 'Sandy Squirrel Bot', description: 'Telegram-бот, который скачивает медиа с YouTube, Instagram и Facebook и конвертирует файлы (DOCX, PDF, PPTX, изображения, аудио и видео) прямо в переписке, не выходя из чата.', artLabel: 'SANDY', stack: ['Python', 'aiogram', 'PostgreSQL', 'FFmpeg', 'LibreOffice', 'Pandoc', 'GitHub Actions'], linkLabel: 'Попробовать в Telegram', link: 'https://t.me/Sandy67_Bot' },
+        {
+          ...jeibProject,
+          tag: 'Приложение для Windows',
+          title: 'Jeib',
+          description: 'Отслеживайте расходы, задавайте месячные лимиты и узнавайте, сколько ещё можно тратить в день. Планируйте бюджеты, экспортируйте отчёты в Excel или PDF и храните данные на своём компьютере.',
+          linkLabel: 'Скачать для Windows',
+          sourceLinkLabel: 'Исходный код на GitHub',
+        },
+        { id: 'emilie', index: 'C / 03', tag: 'Дизайн и брендинг · не программный проект', title: 'Émilie Atelier', description: 'Творческая дизайн-практика под маркой L\'Art d\'Émilie — фирменный стиль и логотипы, рекламные и соцсетевые макеты для брендов еды и напитков, приглашения на события и UI/UX-макеты. Здесь он стоит именно как дизайн, а не инженерия: он влияет на то, как я думаю об интерфейсах, но кода за ним нет.', artLabel: 'ÉMILIE', stack: ['Branding', 'Logo design', 'Promo design', 'Social media', 'UI/UX'], galleryLabel: 'Избранные работы', gallery: ['Запуск вкусов макарон · пост для соцсетей', 'Комбо с бургером · постер', 'Линейка донатов · постер'], linkLabel: 'Посмотреть работы в Instagram', link: 'https://www.instagram.com/emilie.art4?igsi=MTlvdXpmdnd1eHYwdQ%3D%3D' },
+      ],
     },
     skills: {
       kicker: '03 / инструменты', title: 'Рабочий набор.', intro: 'Инструменты полезны, когда помогают идее стать точнее.',
